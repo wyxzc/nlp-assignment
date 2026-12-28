@@ -1,7 +1,5 @@
 # 奖励模型为什么偏爱长回答？（题目四）
 
-> **成员**：尹涵、吴昱欣
-
 本项目围绕两个核心问题开展对照实验：
 1. **诊断（实验一）**：在 RM-Bench（1327 题三风格）与自建受控样本上，定量拆解 `Skywork-Reward-V2-Qwen3-1.7B / 4B` 偏好长回答的三层驱动——纯机械长度、等长 Markdown 排版、真实信息增量。
 2. **干预（实验二）**：在防泄漏 UltraFeedback 偏好数据上，基于 `Qwen2.5-3B-Instruct`（LoRA DPO）对比 Base、Group A（随机负例）、Group B（同分长度匹配）、Group C（强制 $\Delta L \le 0$）与 Group D（LD-DPO `ld_alpha=0.5`），并通过封存 `test_prefs`（300 题）、GSM8K（500 题）、MBPP（全量 257 题）及双向匿名双模型自动裁判（DeepSeek-Chat + GPT-6.3-Astra，100 题）检验去长度偏差在不同任务上的误伤边界。
@@ -28,7 +26,7 @@
 
 ## 一、运行环境与硬件
 
-- **系统与硬件**：Ubuntu 22.04.5 LTS；单张 RTX 5090（32 GB）即可复现全部训练与推理（单组 LoRA DPO 峰值显存 `8.32 GB`，约 24 分钟）；**仅从原始输出再生结果表与图表只需 CPU（< 10 秒）**。
+- **系统与硬件**：Ubuntu 22.04.5 LTS；单张 RTX 5090（32 GB）即可复现全部训练与推理（单组 LoRA DPO 峰值显存 `8.32 GB`，约 24 分钟）。
 - **核心依赖**（完整清单见 `requirements.txt`）：`Python 3.12.14`、`torch==2.10.0+cu128`、`transformers==5.27.1`、`trl==1.20.0`、`peft==0.22.0`、`datasets==5.2.0`、`accelerate==1.16.0`、`scipy`、`scikit-learn`、`matplotlib==3.11.2`。
 
 ```bash
@@ -44,7 +42,7 @@ uv pip install -r requirements.txt
 
 ### 2. 核心自建与处理数据（位于 `data/`)
 | 文件 | 用途简介 |
-|---|---|---|
+|---|---|
 | `data/final_300_v2.csv` | 实验一 300 对内容受控长度样本（150 冗余扩写 + 150 冗余删除） | 
 | `data/exp1_infogain_150.csv` | 实验一 150 题信息增量扩写对照样本（与冗余扩写近等长，拆解纯长度 vs 有效信息） | 
 | `data/exp1_format_100.csv` | 实验一 100 题等长纯自然段 vs Markdown 排版样本（量化零长度增量下的格式偏见） | 
