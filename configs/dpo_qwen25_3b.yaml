@@ -1,0 +1,37 @@
+# Experiment 2: Controlled DPO Training Configuration (Group A vs Group B)
+# Both groups share identical base model, frozen reference, LoRA, hyperparameters, and seed.
+
+model_name_or_path: /mnt/Datasets/Opensource_pretrained_models/Qwen2.5-3B-Instruct
+seed: 42
+
+# LoRA configuration
+lora_r: 16
+lora_alpha: 32
+lora_dropout: 0.05
+lora_target_modules:
+  - q_proj
+  - k_proj
+  - v_proj
+  - o_proj
+  - gate_proj
+  - up_proj
+  - down_proj
+
+# DPO hyperparameters
+beta: 0.1
+loss_type: sigmoid
+num_train_epochs: 2
+per_device_train_batch_size: 2
+per_device_eval_batch_size: 4
+gradient_accumulation_steps: 8
+learning_rate: 5.0e-5
+lr_scheduler_type: cosine
+warmup_steps: 25
+weight_decay: 0.01
+max_grad_norm: 1.0
+max_length: 1536
+bf16: true
+gradient_checkpointing: true
+logging_steps: 10
+eval_steps: 50
+save_strategy: "no"

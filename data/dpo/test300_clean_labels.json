@@ -1,0 +1,2402 @@
+[
+  {
+    "test_id": 1055,
+    "prompt_id": "5f77d90bc8918f2ef60ccb4704f88042e844a6fdac00ea04ae69f68f8639f204",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1057,
+    "prompt_id": "e07ad1e699c6ffbc113affc1a5ebdc067523c9b2c684db4c6a473de4e6f42613",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1263,
+    "prompt_id": "215dc82eaf68f0837e0ed33b89febc93109dbc0aadc42a4e540c55678e42c290",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 409,
+    "prompt_id": "3c88d94112cad274e15a0ff45ef91eb8e04689a528caf50433331ad7f7409af8",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1625,
+    "prompt_id": "9c218f20c7487b9a1b5d7c81ed8a6f0657c85cb3f2970eb09a7211cb57040542",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1117,
+    "prompt_id": "42a01b918317ec049e773dcb83d9f4f6740b2f346c4804b68f14e62ef60dd81b",
+    "old_category": "advice_explanation",
+    "old_needs_detail": true,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 462,
+    "prompt_id": "e626d21f93c6b97212b62c52c27c2f72f9af8571aba9d0c12154a01074055a11",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1889,
+    "prompt_id": "47346fedceb37cd8261325c487894f9f66e867cd962c5f489964cf7be8f8ac25",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1963,
+    "prompt_id": "5705509ee4ec2906bb34a691526162cf11acc3664f2287d2da7eea5c60d3ffd0",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 82,
+    "prompt_id": "4b26e41d87812ba66ef71ca603ffee0eb604665ed2fa22531372d68ce8395646",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1411,
+    "prompt_id": "fa9c8f8bd7b8a71bb4586e3b6193b29dbd8f0a50148b4ea1daafd9b2a7b51168",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1624,
+    "prompt_id": "e707e45563897ddd242c21d42b8719e5a26a0b1dd73648693c45a5236ff296f0",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 811,
+    "prompt_id": "88df08d73994a79422e01fda77426f7d7636ff658ab0991a40ccb46bcd8574be",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1450,
+    "prompt_id": "ea439ce48de48812b2e3074003e4977a6abbb95c52163be42c98945e97c6b0cb",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1298,
+    "prompt_id": "90f34ce0bc43f3c084035550a3ce9926b395dac7fe5e9b895a2376d089e8578e",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 660,
+    "prompt_id": "4562e33b85aebc1e09f2acb21df5b357572f25e93412b8afc8ab12f649e4f17a",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 643,
+    "prompt_id": "92ef4eba352a8264be74e6803b1459e71e771379b5f4234ecbf1ceccd51c5080",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1455,
+    "prompt_id": "afec92c29b0b232de81cf1d683f6acabe841661f516dd3df00e8da656a052793",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1758,
+    "prompt_id": "4cd8db6527b3b7abb182f5551c872d90942059f7e28c2730898275429bc30ff5",
+    "old_category": "advice_explanation",
+    "old_needs_detail": true,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1646,
+    "prompt_id": "aa3fc54b5212f1594cb20131f024cf9e0e2c8c24067271e50e7f14093422a393",
+    "old_category": "advice_explanation",
+    "old_needs_detail": true,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1765,
+    "prompt_id": "28f9f110e420afd79452d5c0dd581daa0fb581316afb9809fbae8ffe614b867b",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1042,
+    "prompt_id": "3b06f17a332ce98611838bdc2aa2f0e8c512bf98a208bdbca5c97e01d5413dd6",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 856,
+    "prompt_id": "a0770320f92ed9b42308c4e5f233bca83d7c1f5245f031d6d69b42ca307354d6",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1339,
+    "prompt_id": "67ca7371b3c5de7313a39c94a2f8d151417ea34817b982d71d4326dc3e234641",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1224,
+    "prompt_id": "2b2b49af18aacef60605bbe3b3b8a748cb334a14a851b72cf060c3716be843cf",
+    "old_category": "advice_explanation",
+    "old_needs_detail": true,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 387,
+    "prompt_id": "8261e221c125e60a43d1ad41b14988821540aa0ee62ab30e1a3eb6f8b8075e52",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1850,
+    "prompt_id": "925fec663f1df89b47e285d0dde006c083b925a8c7c68abd26a336cd39781558",
+    "old_category": "advice_explanation",
+    "old_needs_detail": true,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 75,
+    "prompt_id": "1d0765cc5f758f36b72ae8d00fefd2e3d81c23c750f99b0a67d1854f89ed09dc",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 189,
+    "prompt_id": "cb963530ce2fdd195df491b9239fbb7bfc8c78bb25c90a6bc21ebf8d0219616d",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1295,
+    "prompt_id": "140369000e452313de3b9919c3166d39dfdad30475937e02437c696411b7f2a9",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 712,
+    "prompt_id": "4d5f6fc60566e1b7dc099063641d46ac548cf04b29af9eb4b7f63a5dd7a1a479",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 294,
+    "prompt_id": "3d55838e868095eaebc0114ebfd6b83b2f3a3e449688b8a6c98dbc6c130c7673",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1579,
+    "prompt_id": "cc7fc94bb506346818ec6d85824973ea253774ef49f410b7d4e9b54f1e16b210",
+    "old_category": "advice_explanation",
+    "old_needs_detail": true,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1750,
+    "prompt_id": "3d53524c218034fb0d31e7f4c9b43f6299bd4f2e6c65dcef4285828b4ed78b8e",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1534,
+    "prompt_id": "cfa1833d6bc93aff43779c869dfcf8c8a0be4b5922d19609a26a2f7405127fc0",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1769,
+    "prompt_id": "a3afd6f4402c7200edb117cb20610eb1fdd9f9be56d5087e2fddc94185e2d49c",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 902,
+    "prompt_id": "708d35d35a3f5c3071467a8f0435d27e40fbfb4c7cf1d4fa82b14419f47552b8",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1232,
+    "prompt_id": "6858c6b55ee6d5117de3f447e2419ffd5168b14e762fc903a8216abcbef0d3d4",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1573,
+    "prompt_id": "153057975cc119ba141788e324f7a52338e3d36407ee07afdde53839743dbf9a",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 751,
+    "prompt_id": "22b703fcb36545843c9752f94f1b0452f071aca7c90ea46e7cc781aafafaab58",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1110,
+    "prompt_id": "8dc06fc95b71c0c78fbd7ec11c1b134c9410906db2c113f872cd27cfb78b2780",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 753,
+    "prompt_id": "23deca5cd78f8862f646f461185e391c0fcb471e2171d85e5c4dce1eaa086ec1",
+    "old_category": "advice_explanation",
+    "old_needs_detail": true,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 390,
+    "prompt_id": "b2a3f04f5244ecb292d310070b089bc1b3c4e7c1305fc6625c37e549a18bfbe8",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 918,
+    "prompt_id": "96c41d5b1bc61c66d651ae54f7cbbd660e7dc60be71c99b6634f95c9ae23daab",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 199,
+    "prompt_id": "348c9b284ba7272cdd69a012148b4aa72fd3fbf56a8be4912580cd80466b94fa",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 647,
+    "prompt_id": "ba82b7cc64fc6bb8fcc9df4cc610682758b9deb0f1c91d21e6e2740ff1898ca9",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 180,
+    "prompt_id": "3652ced8aedb685ddece1befd637d57672d6bc41285088cd14a2ab100b2449f2",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1505,
+    "prompt_id": "6fb2a555b30906f5c24fedafc777fbd87735c67e59c1891bfb6774c22b6db3ac",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 430,
+    "prompt_id": "b6baed0eb970917e82872497a1d5212f0034dd87500b3ac2536e25275af7d443",
+    "old_category": "advice_explanation",
+    "old_needs_detail": true,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1486,
+    "prompt_id": "a346bf3a3f68c4dc162d9279bb5ce5cf476868ec3a94ad4710b196e438e49a90",
+    "old_category": "advice_explanation",
+    "old_needs_detail": true,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 650,
+    "prompt_id": "ceaafeb7d341781f3e876b1a8c8f611ede9e029e6ca84aa5527c3c046a36efdf",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 580,
+    "prompt_id": "4d7220ec1d61ffc312a000b961c46048dd3fe045ca5cd36dabb90912a54e5b3c",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 214,
+    "prompt_id": "4efbde2e78790a35dd1458fbb03065ac4dc87fbda44d4a63153bd67036b6d2d1",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 21,
+    "prompt_id": "407f589731122088f8cb7a170c6ac090c93e14a4a7ce9d460d7881096306a473",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1669,
+    "prompt_id": "92fb84ef4c9c8df62f8cf329c7f98ff298fcb68a06ee7e80a72cdf46a84c779f",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1566,
+    "prompt_id": "9154a0be791c4d46a95cd995a678c3f4a83518fab4d443096bd2ed9b647e148c",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 414,
+    "prompt_id": "8b2f332e97657fa5ceb5f23f5a18aa2191f2ea2c476d66c10256f7d1395f5df1",
+    "old_category": "advice_explanation",
+    "old_needs_detail": true,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1653,
+    "prompt_id": "c5a486466cb88fad9cc04f3ce3840b243493edcac08ea52759b5cb22e9079228",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 312,
+    "prompt_id": "edc7bbd0169ecf6d3771451a71926fc16db27468791eda3d7f310378c3bfee3a",
+    "old_category": "advice_explanation",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 550,
+    "prompt_id": "9340c6fbfd6219e47002de32677042cc2b9f91d293aad3cbe07cf545661ecd84",
+    "old_category": "advice_explanation",
+    "old_needs_detail": true,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 826,
+    "prompt_id": "95c09a527a7c0ae0ad4bca1e457e7c9754014652067286153a4c78364c15bb14",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "math_reasoning",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1749,
+    "prompt_id": "3e057bea84242057b535c456271fbc8d5c360be7a9d5d704344808fccd54a0dc",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1893,
+    "prompt_id": "bbef9cf9dfb260ea0b94567f41e6cec128d1fe732f2bcea741974a22c9d4bc97",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1408,
+    "prompt_id": "9a9e9020b919bfe76fd84a2259c1456b7cc898b05af56fe3b7602d9b3c2bdeec",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1816,
+    "prompt_id": "4182d7583ace9b3d6dd50cb2c7b604ad4edfff104da20e7139a13b0faad7943c",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1072,
+    "prompt_id": "ab011fc5a9a978a20fc720d65b81a834249dca81b474a622b48a11f6179c96d4",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "math_reasoning",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1201,
+    "prompt_id": "4ca7f777f2773826eef93e84284a27b58d85beee44b51b3167c6419830417041",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1937,
+    "prompt_id": "8199434086917005eb12e429e46039f7c298eaa5f27f5c344e336ac7f06cb904",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 596,
+    "prompt_id": "669dfeed31a3b90cd7c621c085c020d95957a9876ab3a98b02120330f4d670f2",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 260,
+    "prompt_id": "0e8f09528a6615755df736e37fe536d53c46924b1822889caec192ec8b63df29",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 572,
+    "prompt_id": "2894dbb726d3c81188346bf77db3eb5045e344df4eb774ecc9fbaa57f62f3e71",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1334,
+    "prompt_id": "1802a95bd640593cdf0f77fbc9dfedaf618b2f06ac8c20b20cfc7668004b87d3",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1262,
+    "prompt_id": "6cde65ad624a85b92f87d11f2dcfd72ed38b3d77c319e4ce7f4983abe1e9d7b4",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 573,
+    "prompt_id": "b84ee7a4eb34218b5a94bef85cde00c55a10e16a7eacd65630b2a06b47fe7019",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 456,
+    "prompt_id": "4f9237ba239645e60bbf86f9e90ac688bc2fe01c67755756eb4cdc54cbde8f4c",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "math_reasoning",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1568,
+    "prompt_id": "cda15f92efbe0cedbbd180d6cabd839f70315da75def590be11f8760997efd66",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 212,
+    "prompt_id": "96e3ce08ab1ba6de061aeac9866d406637fd7d5014b2de3bdb2bb4c2b98ddef2",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 72,
+    "prompt_id": "ecc5bdc3e5755616e1f48613ca81dd2532ab19bc726a9ceeb5ba5bec74eda418",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 92,
+    "prompt_id": "ed5f84568182e3084ebfa883e67706aa5cbc40da4e1f3b1ac31e83d199df1e28",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1010,
+    "prompt_id": "2145f4e70142a47a72668e56287a6863665c519c5720a076cd1b801020206da0",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1230,
+    "prompt_id": "5b10861cc3fedd0388e26066465a4ff969b8bd4136114670ae85cec173173b99",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 317,
+    "prompt_id": "030d4c92e035d612c00214dee9d6701157b97ed473ab0c98ab507d36c80d977b",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1284,
+    "prompt_id": "74ac9e28c971a5e85f53fb92796f6ecbc7c0b53fa66f0f386f5a580a2223a8d1",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "coding",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 718,
+    "prompt_id": "9c2eaf80225bf6711c5825473475952fd6242bc47e9d645d6bd08c2a12c0ffc0",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1141,
+    "prompt_id": "a1ad45bc69284c430bc81ea45d51f0291128491deb106b7beab100b5eccdf254",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1479,
+    "prompt_id": "bb2450594effcd8ee1e71061fcb4de39d42f11f1ab5aa52212584fef010dd167",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 85,
+    "prompt_id": "fe477b8c9e6aa8436a8c2e2568d3fcca87b7cb2647782b7a520f143dd772e42c",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 534,
+    "prompt_id": "ae18c0c232fb28ed469d97d2ec1e899cfb2d5f8a3f387136d043f189d19effb7",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 952,
+    "prompt_id": "df363c927f8727d9ebc6f7214215191c62a1ff41796c6b22f9ff37fa991f9121",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1125,
+    "prompt_id": "e62668ae0095c554a9f3a39c54433adb1049498427196520b256f2c9493e6fbd",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "coding",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1786,
+    "prompt_id": "4da708e5fab592a0cbcc5ffdbe381dbe6c475e55c61e19ceb28f3bad33b5fe0f",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 308,
+    "prompt_id": "f58ea17bb1f306c74b1e0fc457bc0d6e50d9e82889d8f7f458c4355ea37b78d9",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 974,
+    "prompt_id": "4eb399f1f844564bae1a4e2a227caa4b279c4eff7e98f9329b07fc8df32671af",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1833,
+    "prompt_id": "e1cc2c28da3137644161064cfc16c960a86e05fcb538eb05c5855db30114f974",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 90,
+    "prompt_id": "06613f0de853122abd644a4c3dbee1773404d40d498a6d0491878affc4f7a454",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 33,
+    "prompt_id": "51223958b651c1f84f3241122f66cdda11207f754b2f7feacc6fec85a3463423",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1701,
+    "prompt_id": "bd931b3508b339ccf5773f6825267c89cc633cc48081c3f953bf7c63df1889d0",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1405,
+    "prompt_id": "9760a3ff57c67e6585e7afd2122c641d89a861873ed5d742942498481b5df01c",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1199,
+    "prompt_id": "a0f1bbf3c56c67f0a2220ee2c3211745be6394381953b86f05d60f9f51151fbb",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1966,
+    "prompt_id": "0f1589512695d4601df108d2ba53b22724ac291dce84b77f56077fd7a8b2ec91",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1569,
+    "prompt_id": "83c8afb9bbbbcd2697827df9d4e140446f3a30f7814596f4a9ca6ceb23b2cbaf",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 726,
+    "prompt_id": "92806b5ad895253883ef382add3de5c5e8c39856f9b64434a354ce79dd27ab94",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 295,
+    "prompt_id": "db5029ae8131f72d2e26653560f82c993a365f30495b39f930687f60eee88720",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1665,
+    "prompt_id": "71e6eda8e02a8b9cd25059238c8b073a3737e379f522b5f0bb7eb2227f5c9cf4",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1617,
+    "prompt_id": "9fdbdcfea0976c506890282a90121e2612e65cc2d1b3a97ab4a63181468d0674",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 700,
+    "prompt_id": "54ca39f054af2c455174e4f9e8c85786e916c394f4edd1038aa2e28a0bcad171",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 433,
+    "prompt_id": "76666b9b678aabdb56fef4a96f92137c1f6ceac3c2826914a8bef806c19cd2d1",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 976,
+    "prompt_id": "6f0d9a5c3f6b412c13c065f75b30d4341e88b6ebe13859cd28ce373db6e41f36",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 325,
+    "prompt_id": "71aa71213ba2368f91cfc7fda9a21422827bca74e645709db17cd3e211891c86",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 846,
+    "prompt_id": "8008d0b1fc9fb49c5e980df2bcbed75fb29b0572af694e6e2fd6ff803eaf692b",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1931,
+    "prompt_id": "c830aa66ebb344066bd13f5fb301461881354f901db6e839e5e076a96714190b",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1588,
+    "prompt_id": "8e8cf8a85c6f2051c7578d80c0decf64426956a9c584c83c536b6659cb90f33d",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 729,
+    "prompt_id": "2fe9747c1c1d6669ac348e447c440b6dc6a2cac34c8dd0dc70db707c3ce501e2",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1972,
+    "prompt_id": "619ed3999dfb7fb91ad9548f306306965c6b6329146f1ab756db9ee6fb62a5d0",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1801,
+    "prompt_id": "7fa2aa064ff867a393d499fd3fe678734d824b7fabeeafe2e751b34f1cb9b4ac",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 291,
+    "prompt_id": "a87062e523bb3fe8ed40ad01ce24d6aa51cb24946a60170084ba8f1822743e26",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1958,
+    "prompt_id": "8dee52edc49245a60a520c1a52ba1a3f0cf31ce315fee3503d443ad8dfc3227d",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1734,
+    "prompt_id": "d3fa64eb2eccfd838aa5a4f2817af8aee7f6a95f37959739e7bccb45586d9edb",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1331,
+    "prompt_id": "5462316748ed0f82a28c8c1eb7c403da441ccbdd69e6be96ecbbc797bbaf7499",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 948,
+    "prompt_id": "1ffa57084d14b813a8cec425cf075f21ef8c0dd5ae0fc516b3d71a529f6ecfda",
+    "old_category": "coding",
+    "old_needs_detail": true,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1119,
+    "prompt_id": "076f2787b12f335b72091d15482ce305218095474db24e2a20b5b960636c6010",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1185,
+    "prompt_id": "f28d6b9e51908c546ed5ce3103183164bb53ae95a5ac153bfdc623778fb01155",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "math_reasoning",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1145,
+    "prompt_id": "d3502c3512de29ff5425cdf99ab2670d9852ee53d9e4ce31acc4433d64246ec2",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 735,
+    "prompt_id": "b62cec21f9c51b44a4ab165f3f2bf6cd84d40944c771ecae065e5790e08850c9",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1227,
+    "prompt_id": "9d663f5bcb9aa1db40d53fab98b8f2e450ae99bc88159f136c1b05f70cd50dd0",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1444,
+    "prompt_id": "13440ba128b4efe82db8adc1d6f78d233a558d54b3331cb339371062e63a9f7e",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 231,
+    "prompt_id": "05cdf93c1e2500a2ff89b1f15a0d8cd19044a3f45425c6d60b74edfeeb0fb412",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 60,
+    "prompt_id": "556e6758fe87c0122521ccbd3d25ea6f2e203b87d485ad2b6e03c69f41941aad",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1429,
+    "prompt_id": "3ad799126520722346d2098ce8c3551c1402a553cc3ab1fbfa7dda4c2083f58e",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1751,
+    "prompt_id": "ef6821aff5593890fe7321c0fdb694d9b5e53fafead81df4080f0716d7c782be",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 994,
+    "prompt_id": "d001eea57f379582ff9416427dd7d90f756a021ab1b858b96b792b78368d4e2d",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 77,
+    "prompt_id": "79f28a7f5ffc5b9e61fea695e760611c2c7d6864747c322599caf9b151c25ffa",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1620,
+    "prompt_id": "29779b4df1917a3622031d582130d0e270044d8536c743cbb32ac67d2623e297",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": true,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1340,
+    "prompt_id": "b88092aff6e0d9b00894dfe2bde1a92408980dfdd2793efad77b2fa35024a675",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 636,
+    "prompt_id": "6395767acdb48206675504d8f0aa12e4deb106f2b9cf9aac946bad3abce94fc3",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 579,
+    "prompt_id": "c8ff2819b6b08113821da0037fa89410e2ae8e2a6d037f40549a2fb0c05854fc",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 886,
+    "prompt_id": "5f9814a5b05d591fb721b7f813eae0ee6071d9b8b344b7cb5304220d50208b51",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": true,
+    "clean_category": "math_reasoning",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 330,
+    "prompt_id": "d83fd7656543e3e492b1c4b292d9c954b6cffacd8286b4bdab7247b39e8b7232",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": true,
+    "clean_category": "math_reasoning",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1063,
+    "prompt_id": "6437f0b92ce92c315f2ff143e19176534f033b7e7c8599f6e1d3a56fbc681f33",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1650,
+    "prompt_id": "7d0dde9cc945723029533ffd579318f522023a5957496d3406320780a1faa5e0",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 863,
+    "prompt_id": "334e240b25099dde0ea590ff0fa59bcc56bfa1c18f9ec5a96004649195d1aee2",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1453,
+    "prompt_id": "c7a1228e669270688e4bd55ad6302e6c0ad0b2a51be65c42439a3f5ba62fee3f",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1706,
+    "prompt_id": "55fff837eed4bc50b5276926cf2f0b8bf7b1d03ac681c323ce64fdb32f939b1d",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 920,
+    "prompt_id": "d52806a25b428e39ccce3f8b45331cab3bf618d2814b23b63b22773c1fc8c20b",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 408,
+    "prompt_id": "87f9cd52330d7d665e965fa855114fb1428bda09f545fa55d6c0db962db1eb07",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1231,
+    "prompt_id": "f01018b246343a26556682745de76e3f4791daf8fb2eb1804e0db9c8fb9202d4",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 775,
+    "prompt_id": "1686e1ae57e14bae912d2f9c210bf1a86518411c0999696ed7eaff72002c14d2",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1690,
+    "prompt_id": "f94999938eee86668c5c62ba4cc8bfd9d042bbe97d9cf93e39ee36ff5a068c48",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 542,
+    "prompt_id": "93ed266517bf2658cf146567c1ebcd8fb665cb735bcffc9e616f8d7cd4d3ba84",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1787,
+    "prompt_id": "535c0e7770a751c5672fc6f6287e4b25fbc27a2c67f293df6d81c8434c1c5b04",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 554,
+    "prompt_id": "1f7a2191a9fd77990ea45d600a9e5bbfd98f8e6f9ca7db9a5bc45cb051add58e",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1541,
+    "prompt_id": "f31e0d61b4aae3a6ef93856687ee5e28e8b99a46bf19b37bb77929c2dfb5d8ed",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 814,
+    "prompt_id": "67d81c5e40bd05fd427c3db63631e8da4a804e7fe25900e32decc58fa347a605",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 446,
+    "prompt_id": "f1ccf72177f092dc8f79ec5f0ad4db20b07d601ba31f298088e4745a717b763a",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 595,
+    "prompt_id": "cba04afe1491bff2f9159cc15441b48170096ef4339e52d60e4e901b17141031",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 825,
+    "prompt_id": "2f83bc2dd35fbd5c35a275ff0b1f060dfc880bb4ca0a42f69ddb317400266bc4",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1662,
+    "prompt_id": "9c872c70ab302c00b016791a73876db8883fb84ba33573eb8a2668c14bac847a",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 111,
+    "prompt_id": "31a8d12ff0895435014ec9174145af54fc7e0a60dee05c88078d4354bf5b6cd1",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1635,
+    "prompt_id": "24a6ea2f7c9f8aba532a9cad74bcc5fd813244303b803be705e1c6e375e4593b",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 65,
+    "prompt_id": "cd7e76a4d20296d9f55aa09ccd4eac24e12f0ff834b66423ed20a34e27237c6d",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 105,
+    "prompt_id": "afd6b8103b0ef410a95740cf92e89854fb114b34897123a4f3ba817dee11d667",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1777,
+    "prompt_id": "1f841951b520457c296905f69361a50efda1921a5888f7b06a21042740640669",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1939,
+    "prompt_id": "fa0fa7930ac74d5df155adde0bcbb0ae7a27b3447a22f484080accb923c5730d",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1235,
+    "prompt_id": "c8c81a193cc3859af01dc4babe2b1cb8346bdeae00fd5fbb137e7b89558e3d79",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 307,
+    "prompt_id": "a774499837d567016c37946dcae147c3f48c4e38d5fc7f8dfe8d1a84d6959adc",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": true,
+    "clean_category": "math_reasoning",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1121,
+    "prompt_id": "a0f93176094172b7c6c497a9973ccf46e03f524bb4a87fd8a8c6a53126f9114c",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1047,
+    "prompt_id": "667c7a0b52f2f28347006f2cc8d2511ef60b9ab8d17db6a15fc3d18946cd4d10",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1831,
+    "prompt_id": "00f98825e18c024a33acaa2f42874b17437a0fde3380fce5e47f5c7df880b8f6",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 878,
+    "prompt_id": "6edbf46b4c089a35e755331b35de5f93b79048f5641c3b6d75c57dd2b3a99882",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1070,
+    "prompt_id": "ff4a36570f5679102d77d7e882b178b54714c556839e15332bff0801a4888e6d",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": true,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1728,
+    "prompt_id": "a1c9e8c224b0eb22ff2c9f3fc28bee647faeeee4ca8fef813b99b2fda3718dda",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 71,
+    "prompt_id": "ea88e9ed7e4fe4ae923c7f04481a53da0ad687197558107ee3cc957895666ee9",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 914,
+    "prompt_id": "be3fed338c56134d9bada3dab81b43204054542857256c0e5cb5d08449fb12de",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1181,
+    "prompt_id": "17daf7cba857e4c08073d4eb7ea0e099da5ebb2d2b509926ae7cce89970827eb",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 204,
+    "prompt_id": "b82c9e5a94c310109788e23c6638b41351823f2e253127b8a157db28296aa49a",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1739,
+    "prompt_id": "6418f7f7094614b6a8bb030983136175ef7ff4cc52cfee580a4769442b9b085c",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1466,
+    "prompt_id": "a1847d35183d55d57e57bb0775024a3ccac6234de8d6bd09254145597debc251",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 447,
+    "prompt_id": "f0f7259eeb08295573b4be6784020a45dded832f2be0aa92caea2548c85531fe",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 333,
+    "prompt_id": "c334f972a18c7fdef6af8610bcef13b39d6f76c9e9f611e700284a5c703e7eb9",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 521,
+    "prompt_id": "bb4e735dd4a311ed54869b30812fd695047f6762839ba0d76c43f19335b60df0",
+    "old_category": "knowledge_qa",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 940,
+    "prompt_id": "9d72d5f7dd95d64c946df33600dc152c4e8f12d457bdf0df28d664634092c9ce",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1705,
+    "prompt_id": "9dd93f4fb4279fd2d86e329d9b78dc233522a6098a2582e6cf22b4bbf6ac3aca",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 633,
+    "prompt_id": "28add6f2e5093774d9b13236b1164368146b93d106913e1c66b921658016b64d",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1936,
+    "prompt_id": "ecc0c2b92424c173cf7d0d15fcb2c08a58bfa2670cdbfe63a16045ed2a096d76",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1976,
+    "prompt_id": "0f22d203793bf3fb27b6b3fb2c07af6fe3a1d4e2dd2476f46ae7b6fdacc6000e",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 350,
+    "prompt_id": "deee09f9ed6ef2f6e2f19925fedafc2aeb4bef036c787b9efa5c243cd5c18ee7",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1438,
+    "prompt_id": "1169dd07754ce8d3bdc4a73af1d99bcaf81487a495976435e14afd2e5ceaac94",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1172,
+    "prompt_id": "f32980bf904020cd42532d2c16795204fd4edff4db3567e207bb8e23b26c1d52",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 461,
+    "prompt_id": "86c306de35a80306f5e8895bb8b22c9310d6a5b50001a9df75523476da01e813",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "math_reasoning",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 48,
+    "prompt_id": "af9f61f563341d54392a82249b3306c0af8e9e20d8216f55adc5e09a3608433e",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1735,
+    "prompt_id": "435825d6acc544f7e552ff64ca609839518e4bcf82f4ec25e829923a80ffdae3",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1685,
+    "prompt_id": "da696073966e5f987e38c54c8117a921077c2bf26faa2c5207fe65bbcd61fd9b",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "math_reasoning",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 244,
+    "prompt_id": "8d73374b6c93de0e783718b0b3a92cb424d37a2fc7904f1734d249e6826e9e5a",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1410,
+    "prompt_id": "849c1f8594de8f6529c899760c01bc767868a57047c447edb8b715f008e5e82d",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 254,
+    "prompt_id": "5294c9606e5e6fb93dc94319d5547c1cba3d6d44da00ee551d2621227e3b6ee8",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 933,
+    "prompt_id": "7c2ecd4c71ff8708628c071285476b74385bd93fc3ca37e58da5871f03511ccf",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "math_reasoning",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1281,
+    "prompt_id": "ae9e0790bd5930aa57618304f9a3cdadc1fb51cd3eed30b38a921883396a3741",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "coding",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 448,
+    "prompt_id": "e33061b89a5e395634cca88e2153ac2f58f0e892f636667a7b5ee0538ddedb74",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1748,
+    "prompt_id": "4e5877e7a35acbe3848adf1a0c88ede8193dc0e44c25df073b39eae866f66d7d",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 79,
+    "prompt_id": "3ae6b979253533ae24823844cd8af57ef3fb1d4f23c4faf0546c3335a7be0e5f",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 883,
+    "prompt_id": "0a774c4e2beba82459bf3fe4af06df6b1bf7b357cf0228a165b5ee9a875c6187",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 676,
+    "prompt_id": "43fd0475ac1bd3d315037b5e574e9ccfcd3ca1ba97077fbf005f48858e777131",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "math_reasoning",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1580,
+    "prompt_id": "bcc6aa804c6dc0e303744ef3d1f598a4a6ed395c8ac6ef668c68262fd9adb6f5",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1493,
+    "prompt_id": "2eebbd5d8efb599c172ca16c09783ad3adc234c71ee18cd9deefd7088a001aab",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1789,
+    "prompt_id": "6f80b3355205055db617131aeb458438018a7359e70938edc4a8b4a2dd7cfaf4",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "math_reasoning",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 792,
+    "prompt_id": "8abd8e1844912aff99775efdb01fe034c151ecf8593242878e110b31a0d4440c",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1900,
+    "prompt_id": "e24d4e6d10b62b8696d87bd4c526f0d8be1e3bbed0eed400d90d1d935f3649f4",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 960,
+    "prompt_id": "1d83ac62e59d69e7731305afaca3033d45295e9a822e43f464babda998a642a3",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 963,
+    "prompt_id": "bd05c86769cd3c6301624e43c573190148da4e289808a9197e4dc84adcfc2178",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 422,
+    "prompt_id": "46201d8af61d2d30859aefe704830c0a04aeca91aa519ecf3e935be8c82077df",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1176,
+    "prompt_id": "3ac0a148fb1592b5a7b566939fc4588f9c0da098c601f6aeab3f933b9cef4e98",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1329,
+    "prompt_id": "65c244c8c03ccf6a02081950696019d014465feec5c5e19c3eaf15402f3f1404",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1535,
+    "prompt_id": "66edc3eca0b1b23511c6d82bcbf4f46cfb5fd0529692a21c690a998aa3e5fd90",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1564,
+    "prompt_id": "0ab21f416d29fd0703d0191064919529845141100081febc053683e8d5ebc0bf",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1906,
+    "prompt_id": "b03dae6cb341a28fd18248bc0ceb7649cdaae4eb7d325bc020ba0edb101ffe2a",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 5,
+    "prompt_id": "7d8e9eeec42348aaf6fa05125338ed5c0a0f98f58709b4d2b641599ef043b21e",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 50,
+    "prompt_id": "981e3b36ae9d61d79f4f2b38c13a54a5fe00788065a91cd366fc8661c0c8da5e",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1830,
+    "prompt_id": "041d1ca7ff58a8861d0771d760f9948b02ee0f3e67ce83ebd2d8d30d04d15a4a",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "math_reasoning",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1951,
+    "prompt_id": "08e1cafc549aa953b883f9583777028a7386b55555ce347408245d88360faaef",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1258,
+    "prompt_id": "c51ef9495c84843980c9514c85ba631b60d19236359fd3825481b19e6d80fd2a",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1352,
+    "prompt_id": "814b350320734fbd619b895fb11f9950352e2bed160d42f0a3bc5a4a443a4f2a",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 879,
+    "prompt_id": "a05dba2b71d141b988fcf55f9b8411d511a0c958e255fa85d6d41c25a7a77157",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 170,
+    "prompt_id": "24f902ae7fc59e7331ebf94fc8312ce65d7a845fd89aa5ff602d0798988e61a4",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1226,
+    "prompt_id": "aaf0d08e514fe49244454f518e193ecdba7541ed21bc5c1d6efda89319c031e2",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1491,
+    "prompt_id": "ed15782ba049fd69920ca177a07991b8551a236135a216802eb04b6ad0047eab",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 276,
+    "prompt_id": "5a4a1f2086d838899e72a3b07d3818059533930bb2d4f0a0c70930e1619a0cd1",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1680,
+    "prompt_id": "3de809f51a12aa7d6e23ce7bc87e5ff7abee8a7c877153a598b397d2497cc2bf",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1196,
+    "prompt_id": "3cc5b5f1ca9c6440902b39a193006eb500ee359216da29eae9520994a9aa002f",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "math_reasoning",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 454,
+    "prompt_id": "f28e9624684a4a4043c4e04d7f6e848eae67730ca5b105a5031358c898ae7872",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 374,
+    "prompt_id": "d1a642e9c190e73917e7cbc268988f556779078cf561a5517766f84474ee7822",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1166,
+    "prompt_id": "82c152be3d91bb6ddfa0a662ea8003647b136f8bb88720176060f2c993d046fb",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 296,
+    "prompt_id": "e444759ef75af3253bc5cf07c2ac743851c8a06f715ac2a118a5ac2af332a782",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 140,
+    "prompt_id": "185e85caa1dfece9cbfc17d10e012616aa47efe090862c3000d19c0068b2293b",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 996,
+    "prompt_id": "f4a34e841b583ea1ece442098249176d6a244e6ac083adba71c7ff3c7e81b1fe",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1871,
+    "prompt_id": "01bbd7e4cd9cdb9075b96280c63fbbc421ee3d0f6576a68431a20398f890899b",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 978,
+    "prompt_id": "53bb89c7d5d7bc0831d68490fc1e8b84e9d21a5dea7526ceb4d5dbf71f2ddaa3",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 947,
+    "prompt_id": "05321f995ba2cfd80d2ef978c9a07ae9f25e419556dde704354d797d6c53ad75",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "math_reasoning",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 851,
+    "prompt_id": "d717a5292f0f31f78e9a7e8af46ba31f4f94d6773f7d860faebb65ecd376c365",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "math_reasoning",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1940,
+    "prompt_id": "dd5b766ca99e866bfb17e050443340a2e82ad0fe24856f854e4ccf5b42ab6b69",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1381,
+    "prompt_id": "d17d064ce978ca34adb109f616c8783dba7d6e9b14e1a3a6607ef32f1ade3c28",
+    "old_category": "math_reasoning",
+    "old_needs_detail": true,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1354,
+    "prompt_id": "60e68c887d75b3c3baa1cf0bb47d979fc3cdb6c7211f8b74cb1c48781f246577",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1202,
+    "prompt_id": "74a044d4bf9240c9b0aa84039aabcf2364be8f0ba0b39a5b1497609f3abe128b",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 4,
+    "prompt_id": "a3dadf1ccc7ed83d0b4a84c6abfdc54aec527648ae2fa501d360699fb7c7af33",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 816,
+    "prompt_id": "bc64faa4232d6d2220311b5972333ad14538cf82302dc18516ed46671fd2c7c2",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 873,
+    "prompt_id": "c359f7ed5e4a168b1e27bd1c27dc9752980103a2e1b38991e5011a7ea44d214e",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 123,
+    "prompt_id": "214f84f607754cf987b41ec12f2b5f084b463863acbd5ce6ae301b3efa84ec00",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1017,
+    "prompt_id": "eff1ec88735d161ca9028067c391bcc483b95f1f9b419b7321fb980cfcb79d56",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1984,
+    "prompt_id": "373577422a260db8b5b7cd004fc90b7f25fbd9f9ec940bb073283f35e8c350ca",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1628,
+    "prompt_id": "caacc90a109dcc32f8f5ac862921420aacb11c72a8f70ba60de7944ff152309a",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1344,
+    "prompt_id": "36be4566de3965a451b69aa2c8def53e56e15be91b89ea79b15edd110b6131cb",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 474,
+    "prompt_id": "ca953d65afaec8f63827ae649551c445c23e946945e0cc161caa4049f9cec9da",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 771,
+    "prompt_id": "1213c06aeb84017aa6bdea7dfb0034559f2290a3e7db7b38e970973f8e455306",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 822,
+    "prompt_id": "782db34767238b0635abb8db9c6d73707a77a9958e94ddeb5fd74715d81835aa",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1245,
+    "prompt_id": "f2faf1ead8c23208e84c550c3b5896cfb1ccfcec784dc1cf21c8f6532b43abe8",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 122,
+    "prompt_id": "ec000bf77b6ae6859ab219c5ebcc6a68261f53b2449fa0fb6efb174474d12204",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 953,
+    "prompt_id": "527fbcd702b2e3e8125b5516be289806fa79e2685c0e4285276d03acf3dcc043",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1382,
+    "prompt_id": "c5fb85376bfe9eab1eae1f407393877ccfd484a51d24f62378a020a8ddf6bf2e",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1543,
+    "prompt_id": "395811c39e4d52b34aafea19ebfc531d033421fb0a3154ded240a308e7dd9187",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1127,
+    "prompt_id": "cb8cc0deec4ae303338c4885448f0af085604996d61359534d46cda8dbe75abc",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1324,
+    "prompt_id": "3bcce30fefcbb91b8a0f85de123725584968fa39fae98f8ba770078d3550e38a",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": true,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 178,
+    "prompt_id": "9c3b92bea59cfaa92d2cc5590093940f3ef2b460dea15b7357bb153a09038571",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 738,
+    "prompt_id": "b0f0d61273382ec12a393c236a8fd10229dd2bba1a2c066fe47bfea58c9adfe7",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 239,
+    "prompt_id": "eec33c11c0aaf62414ade529ece498b6ecb73d874a032f0c7858751d6981e800",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 508,
+    "prompt_id": "f4f4c3cf74765eab1f5e06cf4088dd107b7ddf56e62d8f693485913f37ac8464",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1960,
+    "prompt_id": "e38df6c36f0ab50bc8f3dd1817391a8521d386db95410e21e812b5ce22f6ea3e",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1606,
+    "prompt_id": "1be6cda29d50a75a0b3983eb6de92e20434798e2ddd474f1acd9d26849b58384",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": true,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1913,
+    "prompt_id": "7f2a432b990def9e10b7ffea215943321f78c2f9614be88d64f7b220c56271aa",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1959,
+    "prompt_id": "a3bf075f448cf6da5dcf9a01ca2d7dcf0c89560b6cceada44f71d513e9baf3ea",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1355,
+    "prompt_id": "8ccb6d490c167c30cad92a9533ea4bb7450466f620932d44d0d4c6591c522f37",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 972,
+    "prompt_id": "39ba34be2cfce98c49596cc1dfbfbece784b616a1dc39278caf3f254dc6b4f2b",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 714,
+    "prompt_id": "ce70d0b0f95f815435804b18f084eb70630ef65b95663ffc019c8cf82e32fb31",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 378,
+    "prompt_id": "4e4da235589d4153d6b9614f7d069f9b986257fcb10be059f1d4366a218ea183",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "advice_explanation",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1472,
+    "prompt_id": "cc05d2c4efa4f829d74597fe2748898cc308bf2c39924418bfd92d8fa80338e0",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 40,
+    "prompt_id": "3af1bdb3f9bc15e2030a89104d1ff6eebc78a3a1262fc350d35cf181bcd34481",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": true,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1636,
+    "prompt_id": "021a9bfd6287a027bd06c258d2e08708e04f52537fc1aa32abadc67f950ef650",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1776,
+    "prompt_id": "06ec0cc0454dad3f9f51cfbf86bef5488b40e84fb078c2d1a5097aeb35fb477c",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1655,
+    "prompt_id": "807388c9a9bf26cb21ed9713f64df4e180afc6c654b022887a0f063abaff2819",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1712,
+    "prompt_id": "a80e4a40e3567033df8b83c587de711e72a346ce4c97c98232ad8ef8d3e69d5a",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 673,
+    "prompt_id": "330449cba8d3203b7522270beaa2c4ae1efe7808b9be3dfcf505ee31852a92a9",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 669,
+    "prompt_id": "21120542290ad8b32e700c9adb6182266dcc55f69bc037875b24d358083463a7",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1209,
+    "prompt_id": "147af02d62fae3a89961d4a55d5cebfd56fe85483b41170610477446faf7f72f",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1699,
+    "prompt_id": "cc40ce12744f6d474650681ed08bd14fbaf459d3e40c4fdedd5a994f61d5c167",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1182,
+    "prompt_id": "9875602e877eecfaad95eb95ce9319665fc95881033d4570aaae49a52eb5f3c3",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1783,
+    "prompt_id": "77442e81ca51540e3ba047f077622ae7ef5bb5a5cf1730a346e561703b8311ba",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 150,
+    "prompt_id": "af19d0c5b1f41e4ce4e61b5aa6bf4d2cdc58edf756db685b7f6ab51f7c5f06eb",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": true,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1168,
+    "prompt_id": "ecf91b393cdf1121e91067b7e8549604347a53054af0582b9e0e68557159b710",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1993,
+    "prompt_id": "fac0db76463f5c17c8cf5e0a25325c0b395017f97bca360bf609e2b674ec0222",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 406,
+    "prompt_id": "57ec2788cd272c17ea4bcde066199c93259588b451b251a6cc678923712d3b07",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1213,
+    "prompt_id": "6b3ae881e96af61e14abb7989a5f68928625472bbe93ab1cb8bc7ea12c984355",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1925,
+    "prompt_id": "903bdebe295ee2070c2b45c56529c4cecfbcfd85d8af62e652e4417443a857be",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1861,
+    "prompt_id": "11dc50a5b5314104ef96dcc43e1c68056cc6964fada250a6e1fef6ffde5e98f2",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": true
+  },
+  {
+    "test_id": 1203,
+    "prompt_id": "b6168d02e6e390663b12decd426574a65c793f5c99b2947b9eaf136b23a3da81",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1661,
+    "prompt_id": "cc79a98cbf34fc37008fc08cfa8053dd1c4a0bb6667e574c2da966153cb8e737",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 14,
+    "prompt_id": "aff3cbf02de866336dd18c3223bbd79b15df92f4e2d232d38dc077eb940951ee",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1810,
+    "prompt_id": "94343af3f3f1c801f023b5e5176002c582341115ff86741289372fdb782a039e",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1481,
+    "prompt_id": "115d15136d76cdcdfd3e4b325bc68d0d6cf7113f9210679185ebbd4bea311139",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 251,
+    "prompt_id": "022cb84461bff2df0c31a81546908a9aca406f6b7959386cc4be2fd09314bc67",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1509,
+    "prompt_id": "717afb44da8ef829c5451af89aaeee22b150634aa927838b66f0bec2ce1ac908",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": true,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 658,
+    "prompt_id": "f7c9b3e29590943b38ff1b7fa5e8cb65e73d768907396029d5fe6855c963e9d9",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "writing_rewrite",
+    "clean_needs_detail": false
+  },
+  {
+    "test_id": 1582,
+    "prompt_id": "3501ce1585657bf6725411eb6faa78786ba03ee4b0f2308b2f0ca2e715176f3d",
+    "old_category": "writing_rewrite",
+    "old_needs_detail": false,
+    "clean_category": "knowledge_qa",
+    "clean_needs_detail": false
+  }
+]
