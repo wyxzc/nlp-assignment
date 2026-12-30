@@ -185,7 +185,7 @@ def main():
     parser.add_argument(
         "--base-model",
         type=str,
-        default="/mnt/Datasets/Opensource_pretrained_models/Qwen2.5-3B-Instruct",
+        default="Qwen/Qwen2.5-3B-Instruct",
     )
     parser.add_argument("--adapter-a", type=Path, default=ROOT / "outputs/dpo_groupA")
     parser.add_argument("--adapter-b", type=Path, default=ROOT / "outputs/dpo_groupB")

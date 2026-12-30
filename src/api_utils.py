@@ -4,6 +4,8 @@ Reads credentials from environment variables first, with optional fallback to a 
 `private.py` file (which is never included in final submission packages).
 """
 
+from __future__ import annotations
+
 import json
 import os
 import re

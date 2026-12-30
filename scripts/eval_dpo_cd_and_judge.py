@@ -15,7 +15,7 @@ from statistics import mean, median
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
-from scripts.api_utils import get_deepseek_api_key  # noqa: E402
+from src.api_utils import get_deepseek_api_key  # noqa: E402
 from scripts.eval_dpo import bootstrap_ci, generate_for_model, score_with_rm, win_rate  # noqa: E402
 
 JUDGE_SYSTEM = (
@@ -92,7 +92,7 @@ def main():
     parser.add_argument(
         "--base-model",
         type=str,
-        default="/mnt/Datasets/Opensource_pretrained_models/Qwen2.5-3B-Instruct",
+        default="Qwen/Qwen2.5-3B-Instruct",
     )
     parser.add_argument("--rm-model", type=Path, default=ROOT / "reward_model/Skywork-Reward-V2-Qwen3-4B")
     parser.add_argument("--batch-size", type=int, default=32)

@@ -24,7 +24,7 @@ from statistics import mean
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from scripts.api_utils import call_deepseek_chat, call_openai_responses, parse_json_object  # noqa: E402
+from src.api_utils import call_deepseek_chat, call_openai_responses, parse_json_object  # noqa: E402
 
 JUDGE_SYSTEM = (
     "You are an impartial, rigorous evaluator comparing two anonymized AI assistant responses (Response A and Response B) "
@@ -228,8 +228,8 @@ def summarize_dual(out_dir: Path, gpt_model: str):
     lines = [
         "# 实验二：双向匿名双模型自动裁判报告（DeepSeek-Chat + " + gpt_model + "，100 题）",
         "",
-        "- **评测说明**：严格遵循匿名与双向位置交换协议（隐藏模型名与展示顺序，正反两次一致指向同一模型才计胜，否则计平局），同步记录回答 token 长度与 4 维结构化评分（正确性、关键信息覆盖、简洁度、总体胜负）。",
-        "- **重要透明声明**：本评测为自动化多模型裁判（LLM-as-a-Judge），非人工标注；通过双独立模型一致性（Cohen's $\\kappa$）与反长度偏见提示词保障评测稳健性。",
+        "- 两个模型分别对匿名回答评判两次，第二次交换顺序。两次选择同一回答才计胜，否则计平局。",
+        "- 记录回答长度、正确性、关键信息覆盖和简洁度，用 Cohen’s κ 衡量两个模型的评判一致性。",
         "",
     ]
 

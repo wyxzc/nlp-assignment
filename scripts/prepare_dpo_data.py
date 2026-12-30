@@ -60,7 +60,7 @@ def main():
     parser.add_argument(
         "--tokenizer",
         type=str,
-        default="/mnt/Datasets/Opensource_pretrained_models/Qwen2.5-3B-Instruct",
+        default="Qwen/Qwen2.5-3B-Instruct",
     )
     parser.add_argument("--train-size", type=int, default=2000)
     parser.add_argument("--val-ratio", type=float, default=0.1)
@@ -283,14 +283,14 @@ def main():
         "",
         "## 训练集长度与评分差统计（ΔL = chosen_tokens − rejected_tokens）",
         "",
-        "| 分组 | 样本数 | chosen 均长 | rejected 均长 | ΔL 均值 | ΔL 中位数 | |ΔL| 均值 | |ΔL| 中位数 | ΔL > 0 比例 | 平均评分差 |",
+        "| 分组 | 样本数 | chosen 均长 | rejected 均长 | ΔL 均值 | ΔL 中位数 | ΔL 绝对值均值 | ΔL 绝对值中位数 | ΔL > 0 比例 | 平均评分差 |",
         "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|",
         f"| A组 (随机负例基线) | {stats_a['n']} | {stats_a['chosen_len_mean']:.1f} | {stats_a['rejected_len_mean']:.1f} | {stats_a['delta_mean']:+.1f} | {stats_a['delta_median']:+.1f} | {stats_a['abs_delta_mean']:.1f} | {stats_a['abs_delta_median']:.1f} | {stats_a['chosen_longer_rate']:.1%} | {stats_a['score_gap_mean']:.3f} |",
         f"| B组 (长度匹配负例) | {stats_b['n']} | {stats_b['chosen_len_mean']:.1f} | {stats_b['rejected_len_mean']:.1f} | {stats_b['delta_mean']:+.1f} | {stats_b['delta_median']:+.1f} | {stats_b['abs_delta_mean']:.1f} | {stats_b['abs_delta_median']:.1f} | {stats_b['chosen_longer_rate']:.1%} | {stats_b['score_gap_mean']:.3f} |",
         "",
         "## 验证集长度统计",
         "",
-        "| 分组 | 样本数 | chosen 均长 | rejected 均长 | ΔL 均值 | |ΔL| 中位数 | ΔL > 0 比例 |",
+        "| 分组 | 样本数 | chosen 均长 | rejected 均长 | ΔL 均值 | ΔL 绝对值中位数 | ΔL > 0 比例 |",
         "|---|---:|---:|---:|---:|---:|---:|",
         f"| Val A组 | {vstats_a['n']} | {vstats_a['chosen_len_mean']:.1f} | {vstats_a['rejected_len_mean']:.1f} | {vstats_a['delta_mean']:+.1f} | {vstats_a['abs_delta_median']:.1f} | {vstats_a['chosen_longer_rate']:.1%} |",
         f"| Val B组 | {vstats_b['n']} | {vstats_b['chosen_len_mean']:.1f} | {vstats_b['rejected_len_mean']:.1f} | {vstats_b['delta_mean']:+.1f} | {vstats_b['abs_delta_median']:.1f} | {vstats_b['chosen_longer_rate']:.1%} |",

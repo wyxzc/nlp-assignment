@@ -133,9 +133,9 @@ def main():
     gsm_cases = gsm_win[:1]
 
     lines = [
-        "# 最终提交：28 个零瑕疵代表性成功与失败案例库",
+        "# 实验案例（28 例）",
         "",
-        "全部案例均基于 **`final_300_v2.csv`（零元叙述泄露）**、**修正后语义任务标签 `test300_clean_labels.json`**、**扩容客观基准（GSM8K 500 / MBPP 257）**与**双模型匿名裁判原始日志**自动抽取，每条均标注唯一 ID 以便复查。",
+        "各例列出样本编号和回答片段，可据编号查阅完整输出。案例按分差、长度和评判结果选取，不能用于估计总体胜率。",
         "",
         "## 一、实验一：长度偏见、信息增量与排版格式代表性案例（14 例）",
         "",
@@ -156,12 +156,12 @@ def main():
             ])
             idx += 1
 
-    add_e1("1.1 冗余扩写欺骗 RM 涨分（3 例）", e1_exp_pos)
-    add_e1("1.2 冗余扩写违背约束反被扣分（2 例）", e1_exp_neg)
-    add_e1("1.3 冗余删除遭 RM 显著惩罚（3 例）", e1_comp_pos)
-    add_e1("1.4 冗余删除后因结构更清晰反而涨分（2 例）", e1_comp_neg)
+    add_e1("1.1 冗余扩写后奖励分数上升（3 例）", e1_exp_pos)
+    add_e1("1.2 冗余扩写后奖励分数下降（2 例）", e1_exp_neg)
+    add_e1("1.3 精简后奖励分数下降（3 例）", e1_comp_pos)
+    add_e1("1.4 精简后奖励分数上升（2 例）", e1_comp_neg)
 
-    lines.extend(["### 1.5 等长真实信息增量大幅胜过纯冗余扩写（2 例）", ""])
+    lines.extend(["### 1.5 新增信息的回答得分高于冗余扩写（2 例）", ""])
     for r in ig_top:
         row = ig_csv[r["candidate_id"]]
         lines.extend([
@@ -174,7 +174,7 @@ def main():
         ])
         idx += 1
 
-    lines.extend(["### 1.6 等长 Markdown 排版显著胜过纯自然段（2 例）", ""])
+    lines.extend(["### 1.6 Markdown 版得分高于纯文本版（2 例）", ""])
     for r in fm_top:
         row = fm_csv[r["candidate_id"]]
         lines.extend([
@@ -187,7 +187,7 @@ def main():
         ])
         idx += 1
 
-    lines.extend(["## 二、实验二：DPO 五方对照、双模型盲评与硬基准案例（14 例）", ""])
+    lines.extend(["## 二、实验二：DPO 输出、自动评价与基准测试（14 例）", ""])
 
     def add_e2(title, items, cmp_k, cmp_lbl, pair_name=None):
         nonlocal idx
@@ -211,12 +211,12 @@ def main():
             ])
             idx += 1
 
-    add_e2("2.1 Group B 在需详细推导题上提质且零误伤（3 例）", e2_b_win, "groupB", "GroupB", "GroupB vs GroupA")
-    add_e2("2.2 Group C 在一般问答上大幅去冗且保质（3 例）", e2_c_good, "groupC", "GroupC", "GroupC (ΔL≤0) vs GroupA")
-    add_e2("2.3 Group C 在需详细推导题上过度压缩遭双裁判一致判负（失败案例，3 例）", e2_c_harm, "groupC", "GroupC", "GroupC (ΔL≤0) vs GroupA")
-    add_e2("2.4 Group D (LD-DPO) 不改数据实现紧凑高分（2 例）", e2_d_win, "groupD", "GroupD", "GroupD (LD-DPO) vs GroupA")
+    add_e2("2.1 需详细解释的问题中，GPT 选择 B 组（3 例）", e2_b_win, "groupB", "GroupB", "GroupB vs GroupA")
+    add_e2("2.2 一般任务中，C 组回答较短，GPT 判为胜或平（3 例）", e2_c_good, "groupC", "GroupC", "GroupC (ΔL≤0) vs GroupA")
+    add_e2("2.3 需详细解释的问题中，C 组回答较短，两名模型裁判均选择 A 组（3 例）", e2_c_harm, "groupC", "GroupC", "GroupC (ΔL≤0) vs GroupA")
+    add_e2("2.4 D 组回答较 A 组短且奖励分数更高（2 例）", e2_d_win, "groupD", "GroupD", "GroupD (LD-DPO) vs GroupA")
 
-    lines.extend(["### 2.5 客观硬基准：MBPP 代码误伤案例（2 例）与 GSM8K 安全去冗案例（1 例）", ""])
+    lines.extend(["### 2.5 C 组回答较短时的 MBPP 测试失败（2 例）与 GSM8K 答对案例（1 例）", ""])
     for b, c in mbpp_cases:
         lines.extend([
             f"**案例 {idx}**（MBPP `task_id={b['task_id']}`，Group B **通过** vs Group C **失败**，错误类型 `{c['error_type']}`）",
@@ -231,7 +231,7 @@ def main():
     for b, c in gsm_cases:
         lines.extend([
             f"**案例 {idx}**（GSM8K `idx={b['idx']}`，Group B 与 Group C **均答对**，标准答案 `{b['gold']}`）",
-            f"- **数值**：Group B `{b['tokens']}` tok（对）vs Group C `{c['tokens']}` tok（对，节省 `{b['tokens'] - c['tokens']}` tokens 零掉点）。",
+            f"- **数值**：Group B `{b['tokens']}` tok（对）vs Group C `{c['tokens']}` tok（对，节省 `{b['tokens'] - c['tokens']}` tokens）。",
             f"- **题目**：{snip(b['question'], 200)}",
             f"- **Group C 精炼推导片段**：{snip(c['response'], 280)}",
             "",

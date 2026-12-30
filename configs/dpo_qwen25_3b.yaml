@@ -1,7 +1,7 @@
 # Experiment 2: Controlled DPO Training Configuration (Group A vs Group B)
 # Both groups share identical base model, frozen reference, LoRA, hyperparameters, and seed.
 
-model_name_or_path: /mnt/Datasets/Opensource_pretrained_models/Qwen2.5-3B-Instruct
+model_name_or_path: Qwen/Qwen2.5-3B-Instruct
 seed: 42
 
 # LoRA configuration

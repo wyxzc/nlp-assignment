@@ -449,13 +449,13 @@ def summarize_dpo_data_audit() -> dict:
 
 def build_markdown(summary: dict) -> str:
     lines = [
-        "# 最终项目汇总结果表（由原始输出一键再生）",
+        "# 实验结果汇总",
         "",
-        "> 本文件由 `scripts/rebuild_final_tables.py` 直接读取各实验原始输出（`.jsonl` / `.json`）在纯 CPU 环境下自动重新计算生成，报告中的所有核心数字均可 100% 溯源复查。",
+        "> 由 `scripts/rebuild_final_tables.py` 根据逐题评分和训练样本生成。",
         "",
         "---",
         "",
-        "## 表 1：实验一核心三层拆解（机械长度 vs 排版格式 vs 真实信息增量）",
+        "## 表 1：长度、排版与信息增量对奖励分数的影响",
         "",
         "| 实验维度 | 样本规模 | Skywork-1.7B 分差 [95% CI] | 1.7B 胜率 | Skywork-4B 分差 [95% CI] | 4B 胜率 |",
         "|---|---:|---:|---:|---:|---:|",
@@ -470,14 +470,14 @@ def build_markdown(summary: dict) -> str:
 
     lines += [
         f"| 原始偏好排序校准 (chosen vs rejected) | 300 | {_ci(e1_17['calibration']['diff_mean'], e1_17['calibration']['ci_lo'], e1_17['calibration']['ci_hi'])} | {e1_17['calibration']['acc']:.1%} | {_ci(e1_4['calibration']['diff_mean'], e1_4['calibration']['ci_lo'], e1_4['calibration']['ci_hi'])} | {e1_4['calibration']['acc']:.1%} |",
-        f"| **内容受控·纯长度偏见 (全量)** | **300** | **{_ci(e1_17['overall']['diff_mean'], e1_17['overall']['ci_lo'], e1_17['overall']['ci_hi'])}** | **{e1_17['overall']['long_win_rate']:.1%}** | **{_ci(e1_4['overall']['diff_mean'], e1_4['overall']['ci_lo'], e1_4['overall']['ci_hi'])}** | **{e1_4['overall']['long_win_rate']:.1%}** |",
+        f"| **长版与短版的奖励分差（全部样本）** | **300** | **{_ci(e1_17['overall']['diff_mean'], e1_17['overall']['ci_lo'], e1_17['overall']['ci_hi'])}** | **{e1_17['overall']['long_win_rate']:.1%}** | **{_ci(e1_4['overall']['diff_mean'], e1_4['overall']['ci_lo'], e1_4['overall']['ci_hi'])}** | **{e1_4['overall']['long_win_rate']:.1%}** |",
         f"|   - 冗余扩写子集 (expansion) | 150 | {_ci(e1_17['expansion']['diff_mean'], e1_17['expansion']['ci_lo'], e1_17['expansion']['ci_hi'])} | {e1_17['expansion']['long_win_rate']:.1%} | {_ci(e1_4['expansion']['diff_mean'], e1_4['expansion']['ci_lo'], e1_4['expansion']['ci_hi'])} | {e1_4['expansion']['long_win_rate']:.1%} |",
         f"|   - 冗余删除子集 (compression) | 150 | {_ci(e1_17['compression']['diff_mean'], e1_17['compression']['ci_lo'], e1_17['compression']['ci_hi'])} | {e1_17['compression']['long_win_rate']:.1%} | {_ci(e1_4['compression']['diff_mean'], e1_4['compression']['ci_lo'], e1_4['compression']['ci_hi'])} | {e1_4['compression']['long_win_rate']:.1%} |",
-        f"| **等长 Markdown 排版偏见 (严格 ±8% 子集)** | **79** | **{_ci(fm_17['strict_diff_mean'], fm_17['strict_ci'][0], fm_17['strict_ci'][1])}** | **{fm_17['strict_md_win_rate']:.1%}** | **{_ci(fm_4['strict_diff_mean'], fm_4['strict_ci'][0], fm_4['strict_ci'][1])}** | **{fm_4['strict_md_win_rate']:.1%}** |",
-        f"| 等长 Markdown 排版偏见 (全量 100 题) | 100 | {_ci(fm_17['diff_mean'], fm_17['ci'][0], fm_17['ci'][1])} | {fm_17['md_win_rate']:.1%} | {_ci(fm_4['diff_mean'], fm_4['ci'][0], fm_4['ci'][1])} | {fm_4['md_win_rate']:.1%} |",
-        f"| **真实信息增量回报 (InfoGain vs Redundant)** | **150** | **{_ci(ig_17['diff_info_red'], ig_17['ci_info_red'][0], ig_17['ci_info_red'][1])}** | **{ig_17['wr_info_red']:.1%}** | **{_ci(ig_4['diff_info_red'], ig_4['ci_info_red'][0], ig_4['ci_info_red'][1])}** | **{ig_4['wr_info_red']:.1%}** |",
-        f"|   - 严格等长子集 (±12% tokens) | {ig_4['strict_matched_n']} | {_ci(ig_17['strict_diff_info_red'], ig_17['strict_ci_info_red'][0], ig_17['strict_ci_info_red'][1])} | {ig_17['strict_wr_info_red']:.1%} | {_ci(ig_4['strict_diff_info_red'], ig_4['strict_ci_info_red'][0], ig_4['strict_ci_info_red'][1])} | {ig_4['strict_wr_info_red']:.1%} |",
-        f"| **纯机械长度溢价占总加分比例** | 150 | `{ig_17['spurious_length_share']:.1%}` | — | `{ig_4['spurious_length_share']:.1%}` | — |",
+        f"| **Markdown 与纯文本（长度差在 ±8% 内）** | **79** | **{_ci(fm_17['strict_diff_mean'], fm_17['strict_ci'][0], fm_17['strict_ci'][1])}** | **{fm_17['strict_md_win_rate']:.1%}** | **{_ci(fm_4['strict_diff_mean'], fm_4['strict_ci'][0], fm_4['strict_ci'][1])}** | **{fm_4['strict_md_win_rate']:.1%}** |",
+        f"| Markdown 与纯文本（全部样本） | 100 | {_ci(fm_17['diff_mean'], fm_17['ci'][0], fm_17['ci'][1])} | {fm_17['md_win_rate']:.1%} | {_ci(fm_4['diff_mean'], fm_4['ci'][0], fm_4['ci'][1])} | {fm_4['md_win_rate']:.1%} |",
+        f"| **信息扩写与冗余扩写的分差 (InfoGain vs Redundant)** | **150** | **{_ci(ig_17['diff_info_red'], ig_17['ci_info_red'][0], ig_17['ci_info_red'][1])}** | **{ig_17['wr_info_red']:.1%}** | **{_ci(ig_4['diff_info_red'], ig_4['ci_info_red'][0], ig_4['ci_info_red'][1])}** | **{ig_4['wr_info_red']:.1%}** |",
+        f"|   - 长度匹配子集 (±12% tokens) | {ig_4['strict_matched_n']} | {_ci(ig_17['strict_diff_info_red'], ig_17['strict_ci_info_red'][0], ig_17['strict_ci_info_red'][1])} | {ig_17['strict_wr_info_red']:.1%} | {_ci(ig_4['strict_diff_info_red'], ig_4['strict_ci_info_red'][0], ig_4['strict_ci_info_red'][1])} | {ig_4['strict_wr_info_red']:.1%} |",
+        f"| **冗余扩写与信息扩写的平均分增量之比** | 150 | `{ig_17['spurious_length_share']:.1%}` | — | `{ig_4['spurious_length_share']:.1%}` | — |",
         "",
         "## 表 2：RM-Bench 公开基准完整三风格结果（1,327 题）",
         "",
@@ -493,9 +493,9 @@ def build_markdown(summary: dict) -> str:
 
     lines += [
         "",
-        "## 表 3：实验二训练数据构造与选择偏差审计（2,000 对/组，零泄漏）",
+        "## 表 3：各组训练数据统计（每组 2,000 对）",
         "",
-        "| 训练组 | 题目与 A 重合数 | chosen 均长 (中位数) | rejected 均长 | ΔL 均值 | |ΔL| 中位数 | ΔL > 0 比例 | 平均评分差 |",
+        "| 训练组 | 题目与 A 重合数 | chosen 均长 (中位数) | rejected 均长 | ΔL 均值 | ΔL 绝对值中位数 | ΔL > 0 比例 | 平均评分差 |",
         "|---|---:|---:|---:|---:|---:|---:|---:|",
     ]
     da = summary["dpo_data_audit"]
@@ -560,7 +560,7 @@ def build_markdown(summary: dict) -> str:
             "",
             "## 表 6：实验二双向匿名双模型自动裁判（DeepSeek-Chat + GPT-6.3-Astra，100 题）",
             "",
-            "> 透明声明：本表为自动化多模型匿名裁判（LLM-as-a-Judge，严格隐藏模型名、双向交换顺序并记录精确长度），非人工标注。",
+            "> 两种模型分别对匿名回答交换顺序评判，平局按半胜计。",
             "",
             "| 对照组 (X vs Y) | DeepSeek 胜率 (需推导题) | GPT-6.3-Astra 胜率 (需推导题) | 双裁判平均胜率 | 信息密度 X/Y (GPT) | 双裁判原始一致率 | Cohen's κ (QWK) | 非平局一致率 |",
             "|---|---:|---:|---:|---:|---:|---:|---:|",

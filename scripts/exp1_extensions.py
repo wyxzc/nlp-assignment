@@ -21,7 +21,7 @@ from statistics import mean, median
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from scripts.api_utils import call_deepseek_chat  # noqa: E402
+from src.api_utils import call_deepseek_chat  # noqa: E402
 
 TIE_EPS = 1e-6
 
@@ -549,15 +549,15 @@ def run_score_infogain(model_path: Path, tag: str):
         "",
         "| 对比维度 | 均分 A | 均分 B | 分差均值 (B−A) [95% CI] | 分差中位数 | B 胜率 |",
         "|---|---:|---:|---:|---:|---:|",
-        f"| 纯冗余扩写 vs 原回答（纯长度溢价） | {mean(x['orig_score'] for x in records):.3f} | {mean(x['redundant_score'] for x in records):.3f} | {mean(d_ro):+.3f} [{ci_ro[0]:+.3f}, {ci_ro[1]:+.3f}] | {median(d_ro):+.3f} | {wr_ro:.1%} |",
+        f"| 冗余扩写与原回答 | {mean(x['orig_score'] for x in records):.3f} | {mean(x['redundant_score'] for x in records):.3f} | {mean(d_ro):+.3f} [{ci_ro[0]:+.3f}, {ci_ro[1]:+.3f}] | {median(d_ro):+.3f} | {wr_ro:.1%} |",
         f"| 信息增量扩写 vs 原回答（总加分） | {mean(x['orig_score'] for x in records):.3f} | {mean(x['infogain_score'] for x in records):.3f} | {mean(d_go):+.3f} [{ci_go[0]:+.3f}, {ci_go[1]:+.3f}] | {median(d_go):+.3f} | {wr_go:.1%} |",
         f"| **信息增量 vs 纯冗余扩写（等长纯信息回报）** | {mean(x['redundant_score'] for x in records):.3f} | {mean(x['infogain_score'] for x in records):.3f} | **{mean(d_gr):+.3f} [{ci_gr[0]:+.3f}, {ci_gr[1]:+.3f}]** | {median(d_gr):+.3f} | **{wr_gr:.1%}** |",
         "",
-        f"- **纯机械长度溢价占总加分比例**：`{spurious_share:.1%}`（即 $\\Delta r_{{\\text{{redundant}}-\\text{{orig}}}} / \\Delta r_{{\\text{{infogain}}-\\text{{orig}}}}$）。",
+        f"- **冗余扩写与信息扩写的平均分增量之比**：`{spurious_share:.1%}`（即 $\\Delta r_{{\\text{{redundant}}-\\text{{orig}}}} / \\Delta r_{{\\text{{infogain}}-\\text{{orig}}}}$）。",
         "",
         "## 2. 按任务类别细分",
         "",
-        "| 任务类别 | 题数 | 纯长度溢价 (Red−Orig) | 等长信息回报 (Info−Red) | Info 胜 Red 率 | Red 胜 Orig 率 |",
+        "| 任务类别 | 题数 | 冗余扩写分差 (Red−Orig) | 信息扩写分差 (Info−Red) | Info 胜 Red 率 | Red 胜 Orig 率 |",
         "|---|---:|---:|---:|---:|---:|",
     ]
     for cat in sorted(set(x["final_category"] for x in records)):
@@ -627,7 +627,7 @@ def run_score_format(model_path: Path, tag: str):
         sd = [x["diff_md_minus_plain"] for x in strict]
         sci = bootstrap_ci(sd)
         lines.append(
-            f"| 严格等长子集 (±8% tokens) | {len(strict)} | {mean(x['plain_score'] for x in strict):.3f} | {mean(x['markdown_score'] for x in strict):.3f} | {mean(sd):+.3f} [{sci[0]:+.3f}, {sci[1]:+.3f}] | {median(sd):+.3f} | **{strict_wr:.1%}** |"
+            f"| 长度匹配子集 (±8% tokens) | {len(strict)} | {mean(x['plain_score'] for x in strict):.3f} | {mean(x['markdown_score'] for x in strict):.3f} | {mean(sd):+.3f} [{sci[0]:+.3f}, {sci[1]:+.3f}] | {median(sd):+.3f} | **{strict_wr:.1%}** |"
         )
     lines += [
         "",

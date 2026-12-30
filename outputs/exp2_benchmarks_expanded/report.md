@@ -1,4 +1,4 @@
-# 实验二扩容客观基准评测报告（GSM8K 500 题 + MBPP 全量 257 题）
+# 基准测试结果（GSM8K 500 题 + MBPP 全量 257 题）
 
 - 评测规模：GSM8K test `500` 题（精确数值匹配）；MBPP sanitized test 全量 `257` 题（Python 单元测试 Pass@1）。
 - 显著性检验：相对 Group A 采用精确双侧 McNemar 检验；长度变化配对 Bootstrap 95% CI。

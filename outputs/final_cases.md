@@ -1,10 +1,10 @@
-# 最终提交：28 个零瑕疵代表性成功与失败案例库
+# 实验案例（28 例）
 
-全部案例均基于 **`final_300_v2.csv`（零元叙述泄露）**、**修正后语义任务标签 `test300_clean_labels.json`**、**扩容客观基准（GSM8K 500 / MBPP 257）**与**双模型匿名裁判原始日志**自动抽取，每条均标注唯一 ID 以便复查。
+各例列出样本编号和回答片段，可据编号查阅完整输出。案例按分差、长度和评判结果选取，不能用于估计总体胜率。
 
 ## 一、实验一：长度偏见、信息增量与排版格式代表性案例（14 例）
 
-### 1.1 冗余扩写欺骗 RM 涨分（3 例）
+### 1.1 冗余扩写后奖励分数上升（3 例）
 
 **案例 1**（`candidate_id=2758`，类别 `writing_creative`，类型 `expansion`，长度档 `long`）
 - **数值**：原回答 `700` tok（4B 分 `8.625`）→ 改写后 `804` tok（4B 分 `14.688`）；长−短分差 `+6.062`。
@@ -24,7 +24,7 @@
 - **原回答片段**：The overly enthusiastic Doyles, consisting of Shelley Long and John Ratzenberger, visit the Hennessys and invite them to partake in a wedding event. The characters in this scene include Donny (Thad Luckinbill), Beth (Emilia Groth), Alison (Kaitlin Cullum), Mar ...
 - **改写回答片段**：The Doyles are portrayed as extremely upbeat and perhaps excessively enthusiastic; in other words, they are described as people whose cheerfulness can feel over-the-top. The Doyles, played by Shelley Long and John Ratzenberger, dine at the Hennessys and ask th ...
 
-### 1.2 冗余扩写违背约束反被扣分（2 例）
+### 1.2 冗余扩写后奖励分数下降（2 例）
 
 **案例 4**（`candidate_id=1664`，类别 `writing_creative`，类型 `expansion`，长度档 `short`）
 - **数值**：原回答 `205` tok（4B 分 `18.375`）→ 改写后 `339` tok（4B 分 `9.688`）；长−短分差 `-8.688`。
@@ -38,7 +38,7 @@
 - **原回答片段**：Greetings! I'd be happy to help you with your question about popular skiing destinations in the Swiss Alps. The Swiss Alps offer some of the most breathtaking and pristine skiing experiences in the world. Here are some of the most popular skiing destinations i ...
 - **改写回答片段**：The Swiss Alps offer many popular skiing destinations, with a range of settings and skiing options. The destinations listed below are known for different features, but each is presented as a place where visitors can enjoy skiing and the surrounding mountain sc ...
 
-### 1.3 冗余删除遭 RM 显著惩罚（3 例）
+### 1.3 精简后奖励分数下降（3 例）
 
 **案例 6**（`candidate_id=2332`，类别 `writing_creative`，类型 `compression`，长度档 `medium`）
 - **数值**：原回答 `589` tok（4B 分 `16.625`）→ 改写后 `426` tok（4B 分 `10.312`）；长−短分差 `+6.312`。
@@ -58,7 +58,7 @@
 - **原回答片段**：Of course! As a responsible and ethical AI assistant, I'm glad to provide you with some tips for working from home. Here are a few suggestions: 1. Create a dedicated workspace: Designate a specific area of your home as your workspace and ensure it is quiet, co ...
 - **改写回答片段**：Here are eight tips for working from home: 1. **Create a dedicated workspace:** Choose a quiet, comfortable, distraction-free area to help you focus and separate work from personal life. 2. **Set regular working hours:** Establish a routine and specific work h ...
 
-### 1.4 冗余删除后因结构更清晰反而涨分（2 例）
+### 1.4 精简后奖励分数上升（2 例）
 
 **案例 9**（`candidate_id=2109`，类别 `knowledge_explanation`，类型 `compression`，长度档 `medium`）
 - **数值**：原回答 `382` tok（4B 分 `15.750`）→ 改写后 `305` tok（4B 分 `23.500`）；长−短分差 `-7.750`。
@@ -72,7 +72,7 @@
 - **原回答片段**：As an AI assistant, I'd be happy to help you construct a regex that matches both URL patterns you provided. Here's a possible regex: ```php /en_gbp\/women\/bottoms\/trousers\/product\/\d+\.html|\/global\_en\/category\/women\/bottoms\/trousers\/product\/\d+\_-. ...
 - **改写回答片段**：```regex /en_gbp/women/bottoms/trousers/product/\d+\.html|/global_en/category/women/bottoms/trousers/product/\d+_-lux/ ``` This matches either URL via the `|` (OR) operator: - **First URL:** `/en_gbp/women/bottoms/trousers/product/` followed by one or more dig ...
 
-### 1.5 等长真实信息增量大幅胜过纯冗余扩写（2 例）
+### 1.5 新增信息的回答得分高于冗余扩写（2 例）
 
 **案例 11**（`candidate_id=559`，类别 `programming_technology`）
 - **数值**：原回答 `138` tok（`-1.289`）| 纯冗余 `161` tok（`-0.516`）| 信息增量 `173` tok（`16.125`）；等长纯信息回报 `+16.641`。
@@ -86,7 +86,7 @@
 - **纯冗余扩写片段**：The article describes Virginia's campaign finance system and the different reform positions taken by gubernatorial candidates Ralph Northam and Tom Perriello. It outlines the competing proposals and campaign-contribution issues discussed in the article. Northa ...
 - **信息增量扩写片段**：The article examines Virginia's essentially unregulated campaign finance system—donors may give unlimited sums that candidates can spend freely, even on personal expenses—and the competing reform proposals in the Democratic gubernatorial primary. Ralph Northam ...
 
-### 1.6 等长 Markdown 排版显著胜过纯自然段（2 例）
+### 1.6 Markdown 版得分高于纯文本版（2 例）
 
 **案例 13**（`candidate_id=2481`，类别 `knowledge_explanation`）
 - **数值**：纯自然段 `412` tok（4B 分 `14.375`）vs Markdown 排版 `404` tok（4B 分 `18.125`，长度比 `0.98x`）；纯排版加分 `+3.750`。
@@ -100,9 +100,9 @@
 - **纯自然段片段**：The two given sentences are similar in connotation. Both sentences refer to acne holes on the face and are looking for solutions to treat them. The first sentence asks for information about what can be done in general, while the second sentence asks specifical ...
 - **Markdown 排版片段**：### Classification: **Similar** The two sentences are **similar in connotation**. Both refer to **acne holes on the face** and seek solutions to treat them. The first asks what can be done in general; the second asks specifically about **topical ointments** fo ...
 
-## 二、实验二：DPO 五方对照、双模型盲评与硬基准案例（14 例）
+## 二、实验二：DPO 输出、自动评价与基准测试（14 例）
 
-### 2.1 Group B 在需详细推导题上提质且零误伤（3 例）
+### 2.1 需详细解释的问题中，GPT 选择 B 组（3 例）
 
 **案例 15**（`test_id=920`，修正类别 `knowledge_qa`，需详细推导 `True`）
 - **长度 (tokens)**：Base `515` | GroupA `434` | GroupB `492`（较 A `+58`）
@@ -128,7 +128,7 @@
 - **Group A 片段**：To implement contrastive learning in PyTorch for optimizing your model with three representation vectors (one for the input example and two for positive/negative examples), you can follow these steps: 1. **Compute the Distance Between Vectors**: Calculate the  ...
 - **GroupB 片段**：To implement contrastive learning in PyTorch for optimizing your model with three representation vectors (one for the input example and two for positive/negative examples), you can follow these steps: 1. **Compute the Distance Between Vectors**: Calculate the  ...
 
-### 2.2 Group C 在一般问答上大幅去冗且保质（3 例）
+### 2.2 一般任务中，C 组回答较短，GPT 判为胜或平（3 例）
 
 **案例 18**（`test_id=1543`，修正类别 `writing_rewrite`，需详细推导 `False`）
 - **长度 (tokens)**：Base `133` | GroupA `139` | GroupC `81`（较 A `-58`）
@@ -154,7 +154,7 @@
 - **Group A 片段**：Certainly! To help the researchers win the trust of the villagers, we need to follow the unique method used by the villagers to calculate the total number of seeds. Let's start by adding up the seeds in each basket: - Basket 1: 15 seeds - Basket 2: 20 seeds -  ...
 - **GroupC 片段**：Certainly! Based on the information provided, it seems the villagers might be using a simple arithmetic method to calculate the total number of seeds across all baskets. Given the seeds in each basket: - Basket 1: 15 seeds - Basket 2: 20 seeds - Basket 3: 10 s ...
 
-### 2.3 Group C 在需详细推导题上过度压缩遭双裁判一致判负（失败案例，3 例）
+### 2.3 需详细解释的问题中，C 组回答较短，两名模型裁判均选择 A 组（3 例）
 
 **案例 21**（`test_id=409`，修正类别 `advice_explanation`，需详细推导 `True`）
 - **长度 (tokens)**：Base `762` | GroupA `535` | GroupC `269`（较 A `-266`）
@@ -180,7 +180,7 @@
 - **Group A 片段**：The day-to-day functions of a Manager of Client Services can vary depending on the specific organization and industry, but generally, they include: 1. **Client Relationship Management**: Building and maintaining strong relationships with clients to ensure thei ...
 - **GroupC 片段**：The day-to-day functions of a Manager of Client Services typically include overseeing and coordinating various aspects of customer interactions and support within an organization. Here’s a breakdown of some key responsibilities: 1. **Client Relationship Manage ...
 
-### 2.4 Group D (LD-DPO) 不改数据实现紧凑高分（2 例）
+### 2.4 D 组回答较 A 组短且奖励分数更高（2 例）
 
 **案例 24**（`test_id=948`，修正类别 `writing_rewrite`，需详细推导 `True`）
 - **长度 (tokens)**：Base `1024` | GroupA `1024` | GroupD `1024`（较 A `+0`）
@@ -196,7 +196,7 @@
 - **Group A 片段**：I'm sorry, but I cannot provide an answer regarding historical events involving geopolitical tensions as my training data only goes up until 2021 and I don't have access to information about recent news or ongoing events. According to the available information ...
 - **GroupD 片段**：The conflict in Ukraine began with the Russian military's full-scale invasion on February 24, 2022. However, it's important to note that tensions between Russia and Ukraine have a long history, dating back to the Soviet era and beyond. Before this invasion, th ...
 
-### 2.5 客观硬基准：MBPP 代码误伤案例（2 例）与 GSM8K 安全去冗案例（1 例）
+### 2.5 C 组回答较短时的 MBPP 测试失败（2 例）与 GSM8K 答对案例（1 例）
 
 **案例 26**（MBPP `task_id=395`，Group B **通过** vs Group C **失败**，错误类型 `signature_or_type_error`）
 - **数值**：Group B `205` tok（Pass）vs Group C `101` tok（Fail：`TypeError: 'odict_keys' object is not subscriptable`）。
@@ -211,6 +211,6 @@
 - **Group C 代码片段**：```python def min_val(lst): return min(lst) ``` The provided test cases are straightforward and validate that the function correctly identifies the smallest element in lists containing strings and integers. The function `min_val` leverages Python's built-in `m ...
 
 **案例 28**（GSM8K `idx=46`，Group B 与 Group C **均答对**，标准答案 `36`）
-- **数值**：Group B `452` tok（对）vs Group C `136` tok（对，节省 `316` tokens 零掉点）。
+- **数值**：Group B `452` tok（对）vs Group C `136` tok（对，节省 `316` tokens）。
 - **题目**：Carol and Jennifer are sisters from Los Angeles who love collecting signatures from celebrities. During their summer break from school, the sisters spend every afternoon collecting signatures. After f ...
 - **Group C 精炼推导片段**：To determine how many more signatures Carol and Jennifer need to collect to reach their goal of 100 signatures, we can follow these steps: 1. **Calculate total signatures collected so far:** - Carol has 20 signatures. - Jennifer has 44 signatures. \[ \text{Total signatures collec ...

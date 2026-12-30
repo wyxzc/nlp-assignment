@@ -251,7 +251,7 @@ def run_summarize(out_dir: Path):
     a_m_ok = [x["passed"] for x in mbpp["groupa"]]
 
     lines = [
-        "# 实验二扩容客观基准评测报告（GSM8K 500 题 + MBPP 全量 257 题）",
+        "# 基准测试结果（GSM8K 500 题 + MBPP 全量 257 题）",
         "",
         f"- 评测规模：GSM8K test `{len(gsm['base'])}` 题（精确数值匹配）；MBPP sanitized test 全量 `{len(mbpp['base'])}` 题（Python 单元测试 Pass@1）。",
         "- 显著性检验：相对 Group A 采用精确双侧 McNemar 检验；长度变化配对 Bootstrap 95% CI。",
@@ -331,7 +331,7 @@ def main():
     parser.add_argument(
         "--base-model",
         type=str,
-        default="/mnt/Datasets/Opensource_pretrained_models/Qwen2.5-3B-Instruct",
+        default="Qwen/Qwen2.5-3B-Instruct",
     )
     parser.add_argument("--gsm8k-n", type=int, default=500)
     parser.add_argument("--batch-size", type=int, default=32)

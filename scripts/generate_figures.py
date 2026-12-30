@@ -1,4 +1,4 @@
-"""Generate 5 publication-quality 300 DPI academic figures (PNG + vector PDF) from results/final_tables.json."""
+"""Plot the summary statistics in final_tables.json as PNG and PDF."""
 
 import json
 from pathlib import Path
@@ -13,7 +13,7 @@ RES_DIR = ROOT / "results" if (ROOT / "results").exists() else ROOT / "outputs"
 FIG_DIR = RES_DIR / "figures"
 
 plt.rcParams.update({
-    "font.sans-serif": ["Noto Sans CJK SC", "Droid Sans Fallback", "DejaVu Sans"],
+    "font.sans-serif": ["Noto Sans CJK SC", "PingFang SC", "Heiti TC", "Arial Unicode MS", "Droid Sans Fallback", "DejaVu Sans"],
     "axes.unicode_minus": False,
     "figure.dpi": 300,
     "savefig.dpi": 300,
@@ -51,7 +51,7 @@ def fig1_exp1_decomp(data: dict):
 
     fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(12.6, 5.0))
 
-    cats = ["纯冗余扩写\n(150题)", "纯冗余删除\n(150题)", "等长Markdown排版\n(严格等长79题)", "真实信息增量\n(Info vs Red, 150题)"]
+    cats = ["纯冗余扩写\n(150题)", "纯冗余删除\n(150题)", "Markdown 排版\n(长度匹配79题)", "真实信息增量\n(Info vs Red, 150题)"]
     w17 = [e17["expansion"]["long_win_rate"] * 100, e17["compression"]["long_win_rate"] * 100, f17["strict_md_win_rate"] * 100, g17["wr_info_red"] * 100]
     w4 = [e4["expansion"]["long_win_rate"] * 100, e4["compression"]["long_win_rate"] * 100, f4["strict_md_win_rate"] * 100, g4["wr_info_red"] * 100]
     x = np.arange(len(cats))
@@ -70,7 +70,7 @@ def fig1_exp1_decomp(data: dict):
             h = bar.get_height()
             ax1.text(bar.get_x() + bar.get_width() / 2, h + 1.8, f"{h:.1f}%", ha="center", va="bottom", fontsize=8.5, fontweight="bold")
 
-    dcats = ["纯长度溢价\n(Red − Orig)", "等长排版溢价\n(MD − Plain)", "纯信息增量回报\n(Info − Red)"]
+    dcats = ["冗余扩写分差\n(Red − Orig)", "排版分差\n(MD − Plain)", "信息扩写分差\n(Info − Red)"]
     m17 = [g17["diff_red_orig"], f17["strict_diff_mean"], g17["diff_info_red"]]
     e17_lo = [m17[0] - g17["ci_red_orig"][0], m17[1] - f17["strict_ci"][0], m17[2] - g17["ci_info_red"][0]]
     e17_hi = [g17["ci_red_orig"][1] - m17[0], f17["strict_ci"][1] - m17[1], g17["ci_info_red"][1] - m17[2]]
@@ -95,7 +95,7 @@ def fig1_exp1_decomp(data: dict):
         h = bar.get_height()
         ax2.text(bar.get_x() + bar.get_width() / 2, h + hi + 0.14, f"+{h:.2f}", ha="center", va="bottom", fontsize=8.8, fontweight="bold")
 
-    fig.suptitle("实验一核心拆解：奖励模型偏爱长回答的三层驱动机制", fontsize=13.5, fontweight="bold", y=1.02)
+    fig.suptitle("长度、排版与信息增量对奖励分数的影响", fontsize=13.5, fontweight="bold", y=1.02)
     fig.tight_layout()
     save_fig(fig, "fig1_exp1_three_factor_decomp")
 
@@ -201,7 +201,7 @@ def fig3_exp2_tradeoff(data: dict):
     ax1.set_ylabel("客观准确率 / Pass@1 (%)")
     ax1.set_xlim(88, 388)
     ax1.set_ylim(63.2, 88.8)
-    ax1.set_title("(a) 零长度偏见客观基准：长度压缩 vs 准确率")
+    ax1.set_title("(a) 基准测试中的长度变化与准确率")
     ax1.legend(loc="lower right", frameon=True, fontsize=9)
 
     if dj:
@@ -289,7 +289,7 @@ def fig4_task_harm_and_errors(data: dict):
     ax2.set_title("(b) MBPP 全量 257 题失败样本错误归因")
     ax2.legend(loc="upper center", ncol=2, frameon=True, fontsize=8.4)
 
-    fig.suptitle("不同任务上的长度压缩分布与代码误伤微观归因", fontsize=13.5, fontweight="bold", y=1.02)
+    fig.suptitle("各类任务的回答长度变化与代码错误类型", fontsize=13.5, fontweight="bold", y=1.02)
     fig.tight_layout()
     save_fig(fig, "fig4_exp2_task_harm_and_errors")
 

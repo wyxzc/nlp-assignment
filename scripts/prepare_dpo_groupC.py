@@ -31,7 +31,7 @@ def main():
     parser.add_argument(
         "--tokenizer",
         type=str,
-        default="/mnt/Datasets/Opensource_pretrained_models/Qwen2.5-3B-Instruct",
+        default="Qwen/Qwen2.5-3B-Instruct",
     )
     parser.add_argument("--train-size", type=int, default=2000)
     parser.add_argument("--val-ratio", type=float, default=0.1)
@@ -155,12 +155,12 @@ def main():
     gaps = [x["chosen_score"] - x["rejected_score"] for x in train_items]
 
     stats = (
-        f"# Group C（严格无正向长度偏置 ΔL ≤ 0）数据集统计\n\n"
+        f"# Group C（ΔL ≤ 0）数据集统计\n\n"
         f"- 满足 $L_{{\\text{{rejected}}}} \\ge L_{{\\text{{chosen}}}}$ 的合格题数：`{len(eligible)}`\n"
         f"- 训练集：`{len(train_items)}` 对，验证集：`{len(val_eval)}` 对（防泄漏断言全部通过）\n"
         f"- chosen 均长：`{mean(x['chosen_tokens'] for x in train_items):.1f}` tokens，rejected 均长：`{mean(x['rejected_tokens'] for x in train_items):.1f}` tokens\n"
-        f"- ΔL 均值：`{mean(deltas):+.1f}`，ΔL 中位数：`{median(deltas):+.1f}`，|ΔL| 中位数：`{median(abs_deltas):.1f}`\n"
-        f"- ΔL > 0 比例：`{sum(1 for d in deltas if d > 0) / len(deltas):.1%}`（严格消除正向长度偏置）\n"
+        f"- ΔL 均值：`{mean(deltas):+.1f}`，ΔL 中位数：`{median(deltas):+.1f}`，ΔL 绝对值中位数：`{median(abs_deltas):.1f}`\n"
+        f"- ΔL > 0 比例：`{sum(1 for d in deltas if d > 0) / len(deltas):.1%}`\n"
         f"- 平均评分差：`{mean(gaps):.3f}`\n"
     )
     (args.out / "groupC_stats.md").write_text(stats, encoding="utf-8")

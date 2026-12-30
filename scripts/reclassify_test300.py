@@ -12,7 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from scripts.api_utils import call_deepseek_chat, parse_json_object  # noqa: E402
+from src.api_utils import call_deepseek_chat, parse_json_object  # noqa: E402
 
 VALID_CATS = (
     "coding",
